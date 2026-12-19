@@ -1,0 +1,2 @@
+# EduNova
+Catalog digital școlar 
