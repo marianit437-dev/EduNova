@@ -1,0 +1,8 @@
+edu.nova.ro {
+  redir https://www.edu.nova.ro{uri} permanent
+}
+www.edu.nova.ro {
+  encode gzip
+  header Strict-Transport-Security "max-age=31536000"
+  reverse_proxy app:3000
+}
